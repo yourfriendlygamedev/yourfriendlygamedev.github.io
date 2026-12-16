@@ -1,0 +1,35 @@
+{
+  "3dassets": [
+    "images/Screenshots/KitbashLibrary.png",
+    "images/Carousel/3Dassets/img01.png",
+    "images/Carousel/3Dassets/img02.png",
+    "images/Carousel/3Dassets/img03.png",
+    "images/Carousel/3Dassets/img04.png",
+    "images/Screenshots/Exveritas.png",
+    "images/Screenshots/Despair.png"
+  ],
+  "techart": [
+    "images/Carousel/TechArt/img01.png",
+    "images/Carousel/TechArt/img02.png",
+    "images/Carousel/TechArt/img03.png",
+    "images/Carousel/TechArt/img04.png",
+    "images/Carousel/TechArt/img05.png",
+    "images/Carousel/TechArt/img06.png"
+  ],
+    "Exveritas": [
+    "images/Carousel/TechArt/img01.png",
+    "images/Carousel/TechArt/img02.png",
+    "images/Carousel/TechArt/img03.png",
+    "images/Carousel/TechArt/img04.png",
+    "images/Carousel/TechArt/img05.png",
+    "images/Carousel/TechArt/img06.png"
+  ],
+      "Despair": [
+    "images/Carousel/TechArt/img01.png",
+    "images/Carousel/TechArt/img02.png",
+    "images/Carousel/TechArt/img03.png",
+    "images/Carousel/TechArt/img04.png",
+    "images/Carousel/TechArt/img05.png",
+    "images/Carousel/TechArt/img06.png"
+  ]
+}
