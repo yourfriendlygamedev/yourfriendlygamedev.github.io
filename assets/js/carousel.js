@@ -1,3 +1,4 @@
+
 // ==============================
 // File: carousel.js
 // Description: JSON-driven rotating image carousel
@@ -5,13 +6,12 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-  // Fetch the JSON file with image lists
   fetch("carousel-images.json")
     .then(response => response.json())
     .then(jsonData => {
 
       const containers = document.querySelectorAll(".rotating-container");
-      const defaultInterval = 4000; // fallback interval
+      const defaultInterval = 4000;
 
       containers.forEach(container => {
         const img = container.querySelector("img");
@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!carouselKey || !jsonData[carouselKey]) return;
 
         const images = jsonData[carouselKey];
-        if (images.length === 0) return;
+        if (images.length <= 1) return;
 
         const interval = container.dataset.interval
           ? parseInt(container.dataset.interval)
@@ -30,18 +30,23 @@ document.addEventListener("DOMContentLoaded", () => {
         let index = 0;
 
         setInterval(() => {
-          // Fade out
-          img.style.opacity = 0;
+          const nextIndex = (index + 1) % images.length;
+          const nextImage = new Image();
 
-          setTimeout(() => {
-            // Advance to next image
-            index = (index + 1) % images.length;
-            img.src = images[index];
+          nextImage.onload = () => {
+            img.style.opacity = 0;
 
-            // Fade in
-            img.style.opacity = 1;
-          }, 800); // match this to your CSS fade duration
+            setTimeout(() => {
+              index = nextIndex;
+              img.src = nextImage.src;
+              img.style.opacity = 1;
+            }, 800);
+          };
+
+          nextImage.src = images[nextIndex];
+
         }, interval);
+
       });
 
     })
