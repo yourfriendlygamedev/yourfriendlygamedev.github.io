@@ -1375,6 +1375,20 @@ input, select, textarea {
 			}
 
 /* Image */
+	.profile-pic {
+		width: 100%;
+		max-width: 500px;
+		height: auto;
+		display: block;
+		margin: 0 auto;
+	}
+
+	@media screen and (max-width: 736px) {
+		.profile-pic {
+			max-width: 180px;
+		}
+	}
+
 
 	#logo {
 	display: flex;
